@@ -20,6 +20,7 @@ The in-game **Updates** tab is a bundled release-notes list, not a live feed fro
 - `js/` and `_next/static/` — runtime bundles
 - `css/` — stylesheets
 - `images/`, `onboarding/`, `models/`, and `grabs/` — visual, course, and rider assets
+- `brand/`, root-level favicon files, and `_next/static/fonts/` — runtime asset paths used by the bundled page
 
 Keep both runtime asset trees and the referenced game assets when copying or deploying the site. Guest progress is stored on the current device; account and online features require their configured backend.
 
